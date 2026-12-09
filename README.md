@@ -24,7 +24,7 @@ Format: Explain in simple English using 5 bullet points. Include the formula, on
 
 Constraints: Avoid complex medical terminology. Do not confuse occupied beds with total patient admissions. Clearly explain the difference between available beds and occupied beds.
 ## What I learned
-[Two or three lines in your own words.]
+A weak prompt gives the AI very little direction. A strong prompt tells the AI its role, task, context, expected format and limitations, producing a more relevant and useful response.
 ## Files
 - `prompts.md` - all five strong prompts, ready to reuse
 - `Zero_Shot_Prompt_Log.xlsx` - weak vs strong prompt log
